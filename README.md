@@ -4,7 +4,8 @@ Proje Yazarı: Görkem Özdemir
 ## Proje Amacı: Kulanıcılara günlük işlerinde (hesaplama, selamlama vb.) yardımcı olcak bir dijital asistan tasarlamak
 ## Projenin Hedefleri: Bu asistanın ilerleyen zamanlarda hangi özellikleri kazanacağını (örneğin v1.0 Akkılı Menüsü, v2.0 Veri Saklama) maddeler halinde yazınız.
 
-##Algoritma 
+Algoritma 
+
 1.Başla
 2.Saat= 0
 3.Ekrana kapaklar kapalı yaz
